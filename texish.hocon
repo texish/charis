@@ -1,5 +1,6 @@
-package { name = "charis", version = "1.0.0", license = "OFL-1.1", texish = "0.0.4" }
+package { name = "charis", version = "1.1.0", license = "OFL-1.1", texish = "0.0.5" }
 typeface {
+  title = "Charis SIL"
   license = "fonts/CharisSIL-6.200/OFL.txt"
   script = "Latn"
   faces = [
